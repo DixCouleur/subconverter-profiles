@@ -24,9 +24,12 @@ dns:
     - https://dns.alidns.com/dns-query
     - https://doh.pub/dns-query
   direct-nameserver:
-  # 让直连域名遵循 nameserver-policy
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
   direct-nameserver-follow-policy: true
   nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
   fallback:
     - https://1.1.1.1/dns-query#🚀 节点选择
     - https://8.8.8.8/dns-query#🚀 节点选择
