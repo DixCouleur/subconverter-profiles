@@ -1,2 +1,4 @@
 # 本地/局域网地址
-DOMAIN-SUFFIX,*.kuaishou.com
+DOMAIN-SUFFIX,kuaishou.com
+DOMAIN-SUFFIX,gifshow.com
+DOMAIN-SUFFIX,it.office.com
